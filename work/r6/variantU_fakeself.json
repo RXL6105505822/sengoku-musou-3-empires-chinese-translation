@@ -1,0 +1,9 @@
+{
+ "elf": "<SM3E_ROOT>\\work\\r6\\variantU.elf",
+ "elf_sha256": "0344af04e3bb9f8495e3cd0c1bdb49d3e82a9370deb402b60539dca35b2b9add",
+ "fake_self": "<SM3E_ROOT>\\work\\r6\\variantU.BIN",
+ "fake_self_size": 8579992,
+ "fake_self_sha256": "32eb0c2f8454606dac183985838128ed73ce59e5db92411d447241a6615e8969",
+ "simulated_makeelf_matches_elf": true,
+ "pass": true
+}

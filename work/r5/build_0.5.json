@@ -1,0 +1,14 @@
+{
+ "bns_v2_sha256": "7bd87b6eb0eaf50c60b4eeb3c364243eee05278e6a6ac14e59e549245439e5a7",
+ "bns_v2_size": 2611531776,
+ "entry12_v2_sha256": "1a5abdd04526c2f922675fe6d2e73cde107f5b58f16e3125e5f20152cc19e870",
+ "iso_05_sha256": "261cc071fd5ab4303612fa50d85fb8a75cca422b8a236a4f665be255590ea7bf",
+ "iso_05_size": 7892107264,
+ "iso_eboot_region_sha256": "723a23536be5f74948585570d0ba30e31ef8eeeba42a369cd0011b8a45ef8ccd",
+ "iso_bns_region_sha256": "7bd87b6eb0eaf50c60b4eeb3c364243eee05278e6a6ac14e59e549245439e5a7",
+ "iso_diff_outside_eboot_bns": true,
+ "release_bns_sha256": "7bd87b6eb0eaf50c60b4eeb3c364243eee05278e6a6ac14e59e549245439e5a7",
+ "release_eboot_sha256": "723a23536be5f74948585570d0ba30e31ef8eeeba42a369cd0011b8a45ef8ccd",
+ "elapsed": 443.0,
+ "note": "fixed BNS v2 (font-code 誾) patched after initial build"
+}

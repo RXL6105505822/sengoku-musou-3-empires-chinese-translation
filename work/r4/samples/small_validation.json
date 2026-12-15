@@ -1,0 +1,85 @@
+{
+ "entry10_varlen": {
+  "entry": 10,
+  "leaf_path": [
+   0
+  ],
+  "old_text_head": "石山本願寺の寺内町として発展した町。本願寺は織田信長と対立し",
+  "new_text_head": "石山本願寺の寺内町として発展した町。本願寺は織田信長と対立し",
+  "old_entry_size": 10234,
+  "new_entry_size": 10242,
+  "delta": 8,
+  "roundtrip_old": true,
+  "other_leaves_unchanged": true,
+  "target_leaf_ok": true,
+  "reparse_ok": true,
+  "pair_table_ok": true,
+  "verified": true
+ },
+ "entry1594_event_varlen": {
+  "entry": 1594,
+  "leaf_path": [
+   2,
+   0
+  ],
+  "old_text_head": "[0000]尾張の大名・織田家と、\n上洛を目論む駿河の今川家",
+  "new_text_head": "[0000]尾張の大名・織田家と、\n上洛を目論む駿河の今川家",
+  "old_entry_size": 11940,
+  "new_entry_size": 11956,
+  "delta": 16,
+  "expected_delta": 16,
+  "roundtrip_old": true,
+  "target_leaf_ok": true,
+  "other_leaves_unchanged": true,
+  "pair_table_ok": true,
+  "verified": true
+ },
+ "entry1315_script_varlen": {
+  "entry": 1315,
+  "leaf_path": [
+   1,
+   3
+  ],
+  "old_text_head": "レア武器\f\u0012「炎槍素戔嗚」\u0010を獲得",
+  "new_text_head": "レア武器\f\u0012「炎槍素戔嗚」\u0010を獲得しました",
+  "old_entry_size": 2332,
+  "new_entry_size": 2340,
+  "delta": 8,
+  "expected_delta": 8,
+  "roundtrip_old": true,
+  "target_leaf_ok": true,
+  "other_leaves_unchanged": true,
+  "pair_table_ok": true,
+  "verified": true
+ },
+ "entry1050_inline_patch_varlen": {
+  "entry": 1050,
+  "leaf_path": [
+   1,
+   2
+  ],
+  "patch_rel": 657,
+  "old_text": "0004\f\u000f味方\u0010本陣の陥落により、敗北！",
+  "new_text": "0004\f\u000f味方\u0010本陣の陥落により、敗北しました！",
+  "old_entry_size": 880,
+  "new_entry_size": 888,
+  "delta": 8,
+  "expected_delta": 8,
+  "roundtrip_old": true,
+  "target_leaf_ok": true,
+  "other_leaves_unchanged": true,
+  "pair_table_ok": true,
+  "verified": true
+ },
+ "entry10_equal_length_inplace": {
+  "entry": 10,
+  "entry_size_unchanged": true,
+  "patch_rel": 432,
+  "old": "大坂",
+  "new": "大阪",
+  "toc_offsets_unchanged": true,
+  "target_ok": true,
+  "other_leaves_unchanged": true,
+  "verified": true
+ }
+}

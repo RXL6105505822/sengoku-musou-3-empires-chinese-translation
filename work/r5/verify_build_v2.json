@@ -1,0 +1,13 @@
+{
+ "stats": {
+  "unchanged_exact": 1401,
+  "bin_ok": 1343,
+  "leaf_changed_ok": 12331,
+  "entries_checked": 600,
+  "leaf_same_ok": 2044,
+  "entry12_changed": 1,
+  "bin_with_inline": 462
+ },
+ "errors": [],
+ "error_count": 0
+}

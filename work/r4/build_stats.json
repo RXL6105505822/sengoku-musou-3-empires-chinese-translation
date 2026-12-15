@@ -1,0 +1,20 @@
+{
+ "encoded_text": 12331,
+ "encoded_inline": 1070,
+ "skipped_inline": 0,
+ "entries_changed": 600,
+ "stats": {
+  "textpack_entries": 597,
+  "size_changed_entries": 593,
+  "inline_applied": 1070,
+  "inline_only_entries": 3,
+  "atlas_entries": 1
+ },
+ "used": 2611425280,
+ "bns_size": 2611531776,
+ "fit": true,
+ "errors": [],
+ "bns_out": "<SM3E_ROOT>\\work\\r4\\LINKDATA_PS3.BNS.full",
+ "bns_sha256": "6d9433ddc5a6b05c5aad4015277e3561bb484074e4e7ece4344d4ef75e992f84",
+ "skipped_inline_sample": []
+}

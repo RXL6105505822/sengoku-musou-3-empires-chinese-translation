@@ -1,0 +1,41 @@
+{
+ "base_iso": "work\\test_iso\\sm3e_bns_v2.iso",
+ "base_iso_sha256": "aca89deca579b9c852e205c3726212905db98ad9a9671b49a7a2d676def1bfa2",
+ "base_region_sha256": "85771649ad8bfb0119198adc9fc127c169738bfed189a7e6192bbdd4079335d1",
+ "out_iso": "work\\test_iso\\sm3e_ui_full.iso",
+ "out_iso_size": 7892107264,
+ "iso_offset": "0x17fc4800",
+ "iso_region_size": 8579992,
+ "image": "work\\r5\\EBOOT_ui_full.BIN",
+ "image_sha256": "5724dda51dd5588b997e9a5aa99d1c7a5115f8d3138b09bd622b937cea23555e",
+ "region_sha256_after": "5724dda51dd5588b997e9a5aa99d1c7a5115f8d3138b09bd622b937cea23555e",
+ "region_matches_image": true,
+ "copy": {
+  "copied": true,
+  "elapsed_s": 20.21,
+  "src_sha256": "aca89deca579b9c852e205c3726212905db98ad9a9671b49a7a2d676def1bfa2"
+ },
+ "full_diff_vs_base": {
+  "diff_bytes": 8542337,
+  "first_diff_offsets": [
+   "0x17fc4808",
+   "0x17fc4ad5",
+   "0x17fc4ad6",
+   "0x17fc4ad7",
+   "0x17fc4aef",
+   "0x17fc4af5",
+   "0x17fc4af6",
+   "0x17fc4af7",
+   "0x17fc4b0f",
+   "0x17fc4b15",
+   "0x17fc4b16",
+   "0x17fc4b17",
+   "0x17fc4b2f",
+   "0x17fc4b35",
+   "0x17fc4b36",
+   "0x17fc4b37"
+  ],
+  "all_inside_eboot_region": true,
+  "elapsed_s": 20.84
+ }
+}

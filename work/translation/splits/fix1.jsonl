@@ -1,0 +1,30 @@
+{"id": "bns_mt_6f600cd37fc7", "category": "event_script", "kind": "fix", "body": "家久は、満足げにうなずき、豊久の兜の緒を切り、\n豊久の兜を脱がせてやったという", "n_chars": 39, "source": "fix"}
+{"id": "bns_mt_f37ccb663b4c", "category": "event_script", "kind": "fix", "body": "お主のような家臣がいればこそ、\nこの老骨が戦場のただ中に身を置けるのだ。\nこの身を置いて死ぬなど、これ以上の不忠はないぞ", "n_chars": 60, "source": "fix"}
+{"id": "bns_mt_f38a97f6d202", "category": "event_script", "kind": "fix", "body": "さて、真犯人についての私の勝手な見解だが、\n今後、一番優位な立場になりそうな者が一番怪しい\n…となると、怪しいのは誰かな", "n_chars": 60, "source": "fix"}
+{"id": "bns_cx_01bd38b1a1c5", "category": "battle_situation_quotes", "kind": "fix", "body": "っかー！[PL][0256]に攻め込まれたか！\nみんなの幸せはわしらにかかっとる。\n敵をこん国から追い出しちゃるんさ！", "n_chars": 59, "source": "fix"}
+{"id": "bns_cx_4479da69b7f7", "category": "battle_situation_quotes", "kind": "fix", "body": "\f\u0010元就\u0010から父上のことを聞き出すのじゃ！\nほむ、\f\u0010元就\u0010を復活させるためには、\n激しく攻め立てねばならんのじゃったな", "n_chars": 60, "source": "fix"}
+{"id": "bns_mt_f7dc84d106d1", "category": "event_script", "kind": "fix", "body": "毛利家の跡取りともあろう者が、\nキラキラしながら、\nそんな猿みたいな奇声を放つもんじゃないよ", "n_chars": 46, "source": "fix"}
+{"id": "bns_mt_ffe9bd7f2a36", "category": "event_script", "kind": "fix", "body": "ですが、私はその頃から気づいておりました。\n氏康様には勝てぬ、私はこの方をお支えすべきだと…", "n_chars": 46, "source": "fix"}
+{"id": "bns_cx_12f82aa2f518", "category": "battle_situation_quotes", "kind": "fix", "body": "戦場に[PL][0238]があるか…。\n占領しておる間は、\n村人の助けで味方拠点を強化できる", "n_chars": 46, "source": "fix"}
+{"id": "bns_cx_44adc1bfc0be", "category": "battle_situation_quotes", "kind": "fix", "body": "[PL][0214]があるか。\nここから狼煙が上がる。\nこれを見た野武士どもが味方に現れるぞ", "n_chars": 46, "source": "fix"}
+{"id": "bns_mt_88f4bcb0f6d0", "category": "event_script", "kind": "fix", "body": "うちの人が熱心に手紙を書いてたんで、\nちょっと後ろから覗いてみたら、こんな手紙を…。\nそしたらうちの人、脱兎のごとく逃げちゃって…", "n_chars": 65, "source": "fix"}
+{"id": "bns_mt_abd3b8666bf0", "category": "event_script", "kind": "fix", "body": "ま、手段を選ばない人って、稼ぎは大きいけど、\nいつまでも手札に入れておけないし。\nいつかは捨てるのも仕方ないか、世の中への体面的に", "n_chars": 65, "source": "fix"}
+{"id": "bns_mt_b5d592f8991b", "category": "event_script", "kind": "fix", "body": "しんどなってしんどなってどうしょうものうなったら、\nうちがいつでも出雲の根の国まで連れていんだげます。\nせーらい、おきばりやすぅ～", "n_chars": 65, "source": "fix"}
+{"id": "bns_mt_f51d37df707f", "category": "event_script", "kind": "fix", "body": "お前様、これが皆が笑って暮らせる世、なんだね。\n心も体もぽかぽかして、とっても気持ちいい…。\nね、お前様、もっとくっついてもいい？", "n_chars": 65, "source": "fix"}
+{"id": "bns_cx_2b138a629ea7", "category": "battle_situation_quotes", "kind": "fix", "body": "これは、[PL][0244]だよ。\n無双ゲージを回復し、敵進軍を阻止できる。\n[PL][0244]に立てば、気分は諸葛亮さんだね～", "n_chars": 65, "source": "fix"}
+{"id": "bns_cx_9d571927e60f", "category": "battle_situation_quotes", "kind": "fix", "body": "[PL][0214]！ここから狼煙が上がる。\nさすれば、義と愛を魂に刻んだ野武士たちが\n我らに味方しようと馳せ参じることだろう！", "n_chars": 64, "source": "fix"}
+{"id": "bns_mt_8f323951590e", "category": "event_script", "kind": "fix", "body": "隆元、どうしても陶晴賢討つべし、と主張するんだね。\n陶坊の没義道を黙認していては、\n毛利家がよって立つべき道を失い、未来を失うと", "n_chars": 64, "source": "fix"}
+{"id": "bns_mt_9f17af2ee9cc", "category": "event_script", "kind": "fix", "body": "こないだの戦いで、大内有利と見た豪族が、\n尼子から寝返って来た勢いに乗りたいのはわかるけど、\nまずはその辺を固めるのが先だろう？", "n_chars": 64, "source": "fix"}
+{"id": "bns_mt_aae066e93d16", "category": "event_script", "kind": "fix", "body": "はい…武士の通、乱世の世は明日も知れませぬ\n普段から養生せねば、いざというとき、\n手が震えて切腹できず、世の物笑いとなりましょう", "n_chars": 64, "source": "fix"}
+{"id": "bns_mt_df9fa11a0a5c", "category": "event_script", "kind": "fix", "body": "でも、優しい光秀さんや悲しい蘭丸さんは、\nそんな思いを表に出さず、ただ信長を信じてる。\nいや、信長を信じる自分が正しいと思ってる", "n_chars": 64, "source": "fix"}
+{"id": "bns_mt_cffc3e41587e", "category": "event_script", "kind": "fix", "body": "責任を感じ、頭を丸める者もおりますが、\nそれでは、髪を伸ばすこともできますまい。\nそんな者は武士を廃業したほうがよいかと", "n_chars": 60, "source": "fix"}
+{"id": "bns_mt_e4391acfdd12", "category": "event_script", "kind": "fix", "body": "あ、そうだ。握り飯とかどうすか？\nお松の握り飯、最高にうまいンすよ！\n塩梅がよくて、食ってると幸せな気分になってですね…", "n_chars": 60, "source": "fix"}
+{"id": "bns_mt_f2f3ffbd7207", "category": "event_script", "kind": "fix", "body": "と、とにかく！こうなっては仕方ない！\nせめて父上が安らかに眠れるよう、\n島津を倒し、大友家を安んじるのだ！…二人でな", "n_chars": 58, "source": "fix"}
+{"id": "bns_mt_86c6f465e37d", "category": "event_script", "kind": "fix", "body": "明智光秀か…出奔の噂は本当だったんだね。\n中国地方に現れたという話は聞かないな", "n_chars": 39, "source": "fix"}
+{"id": "bns_mt_8adb98b715be", "category": "event_script", "kind": "fix", "body": "幼き頃の話だ。\nおとなしく色白であったため、\nあたかも姫のように見えたのだろう", "n_chars": 39, "source": "fix"}
+{"id": "bns_mt_8d09e0d2d7f7", "category": "event_script", "kind": "fix", "body": "うん、そうだ。\nまあ、秀吉自身から出た知恵か、\nその下で働く軍師たちの仕業か…", "n_chars": 39, "source": "fix"}
+{"id": "EUI-02285", "category": "ui_formal", "kind": "fix", "body": "身は一介の武辺。\nいかようになりとお使いくだされ", "n_chars": 24, "source": "fix_ui", "class": "event", "offset": 6387304}
+{"id": "EUI-02318", "category": "ui_formal", "kind": "fix", "body": "武将以外の敵兵に対し\nて、プレイヤーが\n強くなる", "n_chars": 24, "source": "fix_ui", "class": "event", "offset": 6389120}
+{"id": "EUI-02353", "category": "ui_formal", "kind": "fix", "body": "技能の変更や強化を行うための武器を選んでください", "n_chars": 24, "source": "fix_ui", "class": "event", "offset": 6390096}
+{"id": "EUI-02368", "category": "ui_formal", "kind": "fix", "body": "鍛冶屋ランクが%dから%dにランクアップしました", "n_chars": 24, "source": "fix_ui", "class": "template", "offset": 6390664}
+{"id": "EUI-02397", "category": "ui_formal", "kind": "fix", "body": "鍛冶屋の建設費用は全額当店でお支払します！\n建てていただければ%sを全力で\n支援いたしますので、ぜひご検討してみてください", "n_chars": 61, "source": "fix_ui", "class": "template", "offset": 6391728}

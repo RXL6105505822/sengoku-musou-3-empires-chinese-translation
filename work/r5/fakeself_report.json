@@ -1,0 +1,9 @@
+{
+ "elf": "<SM3E_ROOT>\\work\\r5\\EBOOT_ui_full.elf",
+ "elf_sha256": "7c383128e8196d2711e0a1d1129d5776fdd883aaaa269256adaca912ea5c4781",
+ "fake_self": "<SM3E_ROOT>\\work\\r5\\EBOOT_ui_full.BIN",
+ "fake_self_size": 8579992,
+ "fake_self_sha256": "723a23536be5f74948585570d0ba30e31ef8eeeba42a369cd0011b8a45ef8ccd",
+ "simulated_makeelf_matches_elf": true,
+ "pass": true
+}

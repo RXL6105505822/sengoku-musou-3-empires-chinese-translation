@@ -1,0 +1,13 @@
+kind	ui_char	ui_count	original_glyph	orphan_r4_carrier_target	source_slot	alias_char	alias_slot	cp932	restore_max_rgba_diff_vs_original
+ascii	v	19	ｖ	绑	203	勺	1567	0x8ED9	0
+ascii	.	3	．	啊	4	匂	2535	0x93F5	0
+ascii	w	2	ｗ	羁	204	匙	1412	0x8DFA	0
+ascii	N	1	Ｎ	喊	169	匡	953	0x8BA7	0
+direct	惠	3	惠	揍	3443	匪	2695	0x94D9	0
+direct	鞘	1	鞘	噜	1764	卒	2092	0x91B2	0
+borrow	页	20	頁	讥	2863	卵	3187	0x9791	0
+borrow	庙	6	廟	芒	2762	厘	3250	0x97D0	0
+borrow	蓝	4	藍	鲑	3191	叙	1688	0x8F96	0
+borrow	吨	2	噸	瑕	2501	吻	2837	0x95AB	0
+borrow	泼	2	溌	绚	2650	哩	2991	0x9689	0
+borrow	轴	2	軸	驒	1528	唆	1342	0x8DB4	0

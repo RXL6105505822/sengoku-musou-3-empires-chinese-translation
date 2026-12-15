@@ -1,0 +1,39 @@
+{
+ "identity_byte_identical": true,
+ "identity_changed_bytes": 0,
+ "identity_ok": true,
+ "subset": {
+  "selected": 20,
+  "runs_packed": 8,
+  "runs_preserved": 19,
+  "ok": true,
+  "translated_rows": 20,
+  "changed_bytes": 132866,
+  "refs_updated": 7987,
+  "file_refs_total": 461,
+  "file_refs_updated": 250,
+  "empty_remap_refs": 75,
+  "tables_ok": true,
+  "select_sample": [
+   "EUI-00240",
+   "EUI-00466",
+   "EUI-00682",
+   "EUI-00717",
+   "EUI-00893",
+   "EUI-00894",
+   "EUI-01160",
+   "EUI-01162"
+  ]
+ },
+ "force_pack": {
+  "ok": true,
+  "packed_runs": 27,
+  "preserved_runs": 0,
+  "refs_updated": 8718,
+  "file_refs_total": 461,
+  "file_refs_updated": 441,
+  "changed_bytes": 178853,
+  "tables_ok": true
+ },
+ "pass": true
+}

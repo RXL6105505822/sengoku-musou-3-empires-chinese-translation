@@ -1,0 +1,27 @@
+{
+ "rows": 16908,
+ "modes": {
+  "textpack": 12364,
+  "unchanged": 3350,
+  "inline": 1194
+ },
+ "changed": 13401,
+ "changed_by_mode_cat": {
+  "textpack:chapter_intro": 30,
+  "textpack:character_quotes": 2189,
+  "textpack:character_bio": 678,
+  "textpack:battlefield_lore": 28,
+  "textpack:battle_system_messages": 124,
+  "textpack:character_quotes_b": 3165,
+  "textpack:battle_situation_quotes": 774,
+  "textpack:character_banter": 402,
+  "textpack:mission_rule_messages": 20,
+  "inline:stage_rules_inline": 401,
+  "textpack:stage_script": 1205,
+  "textpack:weapon_script": 132,
+  "inline:weapon_names_inline": 654,
+  "inline:reward_items_inline": 15,
+  "textpack:reward_script": 261,
+  "textpack:event_script": 3323
+ }
+}

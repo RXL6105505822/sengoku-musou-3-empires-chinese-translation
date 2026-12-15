@@ -1,0 +1,22 @@
+{
+ "u_bin_sha256": "32eb0c2f8454606dac183985838128ed73ce59e5db92411d447241a6615e8969",
+ "u_elf_sha256": "0344af04e3bb9f8495e3cd0c1bdb49d3e82a9370deb402b60539dca35b2b9add",
+ "u_bin_size": 8579992,
+ "elapsed": {
+  "folder": 3.5,
+  "iso": 32.3,
+  "diff": 49.5,
+  "total": 49.5
+ },
+ "release_eboot_sha256": "32eb0c2f8454606dac183985838128ed73ce59e5db92411d447241a6615e8969",
+ "release_bns_sha256": "7bd87b6eb0eaf50c60b4eeb3c364243eee05278e6a6ac14e59e549245439e5a7",
+ "iso_size": 7892107264,
+ "iso_sha256": "f0f820794e07eb289a80f4ff119ec9229e29bf106f83bfdf215198142356d3bc",
+ "iso_eboot_region_sha256": "32eb0c2f8454606dac183985838128ed73ce59e5db92411d447241a6615e8969",
+ "iso_region_matches_u_bin": true,
+ "diff_vs_0.5": {
+  "diff_bytes": 155442,
+  "outside_eboot_region": 0,
+  "first_outside": []
+ }
+}

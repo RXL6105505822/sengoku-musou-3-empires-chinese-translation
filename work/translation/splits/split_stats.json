@@ -1,0 +1,55 @@
+{
+ "pro": {
+  "items": 4561,
+  "chars": 212589,
+  "batches": 109,
+  "est_tokens": 381560,
+  "categories": {
+   "battlefield_lore": 28,
+   "chapter_intro": 30,
+   "character_bio": 678,
+   "event_script": 3314,
+   "battle_situation_quotes": 396,
+   "battle_system_messages": 84,
+   "mission_rule_messages": 3,
+   "stage_rules_inline": 1,
+   "stage_script": 27
+  }
+ },
+ "plus": {
+  "items": 9699,
+  "chars": 131568,
+  "batches": 127,
+  "est_tokens": 249360,
+  "categories": {
+   "battle_situation_quotes": 380,
+   "battle_system_messages": 38,
+   "character_quotes": 2106,
+   "ruby_text": 38,
+   "stage_rules_inline": 36,
+   "stage_script": 933,
+   "weapon_names_inline": 87,
+   "ui": 6081
+  }
+ },
+ "lite": {
+  "items": 3431,
+  "chars": 46583,
+  "batches": 43,
+  "est_tokens": 87852,
+  "categories": {
+   "character_banter": 402,
+   "character_quotes_b": 3029
+  }
+ },
+ "ruby_base": {
+  "items": 253,
+  "chars": 3267,
+  "batches": 4,
+  "est_tokens": 6380,
+  "categories": {
+   "ruby_text": 253
+  }
+ },
+ "ui_skipped_kana": 1771
+}

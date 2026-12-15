@@ -1,0 +1,63 @@
+{"id": "bns_mt_8bcee7f592ad", "category": "character_bio", "kind": "fix2", "body": "島津家臣。家久の子。義久、義弘の甥にあたる。豊臣秀吉の小田原討伐などに加わり、戦功をあげる。関ヶ原の戦いで、島津軍が東軍を中央突破し退却することとなった時、身代わりとなって義弘を逃がし、捨てかまり戦法で井伊直政隊と戦い、壮烈な討死を遂げた。", "n_chars": 120, "source": "kana_fix"}
+{"id": "bns_mt_8c3bbe9edbe8", "category": "character_bio", "kind": "fix2", "body": "宇喜多家臣。熱心なキリスト教徒。執政として宇喜多秀家に仕え、関ヶ原で先鋒を務めるも敗れる。その後、没落した主家再興と信仰の自由のため、大坂の陣に豊臣方として参戦。大いに活躍し、真田幸村、後藤又兵衛、長宗我部盛親、毛利勝永と並び、大坂城五人衆と呼ばれた。戦後、行方不明となり、彼を恐れた徳川家康は「明石狩り」を命じた。", "n_chars": 158, "source": "kana_fix"}
+{"id": "bns_mt_9744c7f70aaf", "category": "character_bio", "kind": "fix2", "body": "織田家重臣。「退き佐久間」の異名を持つ撤退戦の名手。織田信長が弟と家督を争った際には信長を支持。近江六角氏との戦いや比叡山焼き討ち、長篠の戦い、長島一揆平定で活躍する。だが、石山本願寺との戦いでの不手際を責められ、高野山に追放された。", "n_chars": 117, "source": "kana_fix"}
+{"id": "bns_mt_a0489ccccb8b", "category": "character_bio", "kind": "fix2", "body": "今川家臣。臨済禅僧。法名は崇孚（すうふ／そうふ）。雪斎は号。今川義元の禅および兵法の師。今川家の執政として、武田家、北条家との三国同盟実現に貢献した。また小豆坂合戦で織田信秀を破るなど戦でも活躍。そのとき織田家と交換した人質の松平竹千代（のちの徳川家康）にも兵法を授けたという。", "n_chars": 139, "source": "kana_fix"}
+{"id": "bns_mt_aa04a40a0b38", "category": "character_bio", "kind": "fix2", "body": "黒田家臣。黒田八虎、二十四騎に数えられる。黒田官兵衛、長政父子に仕えて、関ヶ原の戦いなどで活躍したが、のちに長政を嫌い出奔。長政によりどこにも仕官できなくなる「奉公構い」にされた。浪々の末、大坂の陣で豊臣方につく。長政は「又兵衛なら二千の兵を手足のように操る。豊臣は良将を得た」と評した。", "n_chars": 144, "source": "kana_fix"}
+{"id": "bns_mt_d2b0237f4968", "category": "character_bio", "kind": "fix2", "body": "名は正国。賤ヶ岳の戦いでは、主・柴田勝豊に従い、秀吉方につく。しかし柴田勝家に誘われて内応。味方の一部を割いて、敵の側面をあたらせる「中入れ」策に出るが、失敗。加藤清正に討たれた。", "n_chars": 90, "source": "kana_fix"}
+{"id": "bns_mt_df17efda6e9b", "category": "character_bio", "kind": "fix2", "body": "豊臣家臣。ト全の次男。豊臣家に尽くした忠義の士。関ヶ原の戦いでは幼い豊臣秀頼を思い、中立を宣言するが、攻められて西軍に属し、伊勢桑名城を守る。戦後改易。その後、大坂の陣では豊臣方として参戦。徳川家康に招かれたが応じなかった。落城時に自刃。", "n_chars": 119, "source": "kana_fix"}
+{"id": "bns_mt_e9f9f3a6ff76", "category": "character_bio", "kind": "fix2", "body": "筒井家臣。島左近、松倉重信と共に、筒井家三老臣の１人に数えられる。主・順昭が死ぬと黙阿弥という影武者を用い、その死を秘した。これがのちに「元の黙阿弥」という言葉の語原となった。", "n_chars": 88, "source": "kana_fix"}
+{"id": "bns_mt_585dc88c149c", "category": "event_script", "kind": "fix2", "body": "砥石崩れ", "n_chars": 4, "source": "kana_fix"}
+{"id": "bns_mt_a6cd4c9d270d", "category": "event_script", "kind": "fix2", "body": "中国地方で本能寺の変を知った秀吉は、\n後に言う「中国大返し」を決行。\n凄まじい速さで、京にいる明智軍に接近した", "n_chars": 55, "source": "kana_fix"}
+{"id": "bns_mt_d975f88b9e36", "category": "event_script", "kind": "fix2", "body": "しかし、寡兵ながら士気旺盛な義清の猛反撃により、\n武田軍は苦戦を強いられる。\n世に言う、「砥石崩れ」である", "n_chars": 53, "source": "kana_fix"}
+{"id": "bns_cx_66f646c89058", "category": "battle_situation_quotes", "kind": "fix2", "body": "[PL][0214]があります。\n保持していれば狼煙が上がります。\n野武士か味方が来るようです", "n_chars": 47, "source": "kana_fix"}
+{"id": "bns_cx_cdad6b9ab473", "category": "battle_situation_quotes", "kind": "fix2", "body": "[PL][0244]があります。\n無双ゲージを回復し、\n敵の進軍を足止めできる効果があります", "n_chars": 46, "source": "kana_fix"}
+{"id": "bns_mt_ec7e60c78299", "category": "event_script", "kind": "fix2", "body": "お前が大ふへんものと大書して、\n諸士に詰められたときのことを思い出した", "n_chars": 35, "source": "kana_fix"}
+{"id": "bns_cx_fa3975cdc001", "category": "stage_script", "kind": "fix2", "body": "0002\f\u0010武田信玄\u0010と\f\u0010くのいち\u0010、出現！", "n_chars": 23, "source": "kana_fix"}
+{"id": "bns_cx_e9442e625954", "category": "battle_situation_quotes", "kind": "fix2", "body": "[PL][0238]があります。\nここを押さえている間、\n拠点を強化できるようです", "n_chars": 41, "source": "kana_fix"}
+{"id": "bns_mt_7742ef32db6b", "category": "event_script", "kind": "fix2", "body": "なら、あたしに堂々と言えばいいのに！\n心にやましいことがあるから、逃げるんです！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_7eea76a63ed5", "category": "event_script", "kind": "fix2", "body": "これは失礼いたした。\nでは、単刀直入に申す！\nこの政宗に…天下を取らせてほしい！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_823981b68a82", "category": "event_script", "kind": "fix2", "body": "お前の内なる反骨の魂が、\nお前に踊れと叫んでいる…。\n本能のまま舞え…凄絶にな！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_8610eb9bf221", "category": "event_script", "kind": "fix2", "body": "清正！　風邪でも引いたんじゃない？\nさ、おいで。一緒に温めてあげるから、ほらっ！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_8938388afa5a", "category": "event_script", "kind": "fix2", "body": "お、お前…！　\nい、いや、そういえば、\n蘭丸の奴からもそんなこと言われたような…", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_8ee2d41f66cc", "category": "event_script", "kind": "fix2", "body": "うむ！\n皆の者！　豊臣家との戦支度をせよ。\n泰平の世への最後の道、切り拓こうぞ！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_9aab50ff4d4f", "category": "event_script", "kind": "fix2", "body": "慶長３年（１５９８）。\n徳川家康は、病床の豊臣秀吉に呼ばれ、\n大坂城を訪れていた", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_a73145e3e552", "category": "event_script", "kind": "fix2", "body": "そういう人に限って、後でやれ話が違う、\nやれこんなはずじゃなかったって騒ぐんだよ", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_b209797e97b1", "category": "event_script", "kind": "fix2", "body": "はぁっ…誠か！\n立花とは優しいのじゃ！\n元親、立花にも手伝ってもろうてもよいか？", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_b36d29b178e0", "category": "event_script", "kind": "fix2", "body": "俺は雑賀孫市。最強の傭兵にして無敵の色男だ。\n伊達政宗、お前にいい話を持ってきた", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_bd71e1e60b03", "category": "event_script", "kind": "fix2", "body": "おお！　これぞ夫婦の愛、じゃな！\n父上の髪はサラサラゆえ、きっと高く売れようぞ！", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_c7635bc4dc5e", "category": "event_script", "kind": "fix2", "body": "温泉に浸かる熊、発見！\nそれ～！\nあれ？　ごつごつ肌と思いきや、すっべすべじゃん", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_cb68f799401a", "category": "event_script", "kind": "fix2", "body": "はいはい。\n結局は愛しのかみさんの悲しむ顔を見たくないって、\nことなんですよね？", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_cf1ad2394d4e", "category": "event_script", "kind": "fix2", "body": "氏康は再び軍勢を連れて西進。\n甲斐姫の待つ北条本隊と合流し、近江攻略に乗り出した", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_d3f1676c7ea8", "category": "event_script", "kind": "fix2", "body": "秀吉は家臣の三成と数名の従者しか連れておりませぬ。\n景勝様、いかがいたしましょう", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_e10f2d8fbe94", "category": "event_script", "kind": "fix2", "body": "でも、これで毛利はひとつ爆弾を抱えたね。\n織田が荒木を攻めたとき、どうすんだろ？", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_eb9ef731b721", "category": "event_script", "kind": "fix2", "body": "義弘殿、\nいきなり蹴鞠を所望とはどうした心変わりかの？\n嫌いではなかったのかの？", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_f357b07264bc", "category": "event_script", "kind": "fix2", "body": "三成！　馬鹿が。\nうかつな行動が、豊臣の世ばかりでなく、\n俺たちの家を潰すんだぞ", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_fc385cc12b02", "category": "event_script", "kind": "fix2", "body": "そう…愉しみは後で取っておくとしましょう。\n今はあなたとの地獄に浸っていたいから", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_cx_3fd2fa165580", "category": "battle_situation_quotes", "kind": "fix2", "body": "[PL][0244]を押さえておこうか。\n無双ゲージを回復し、敵進軍を阻止できる", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_cx_ca0877bd2341", "category": "battle_situation_quotes", "kind": "fix2", "body": "この[PL][0238]は、占領してる間、\n村人の力で、味方拠点の強化をできンだ", "n_chars": 40, "source": "kana_fix"}
+{"id": "bns_mt_4c4d27112c16", "category": "weapon_names_inline", "kind": "fix2", "body": "「神剣カムド」", "n_chars": 7, "source": "kana_fix"}
+{"id": "bns_mt_83abdc0bc81a", "category": "character_banter", "kind": "fix2", "body": "三弾正が一・退き弾正の技、見ていただきましょう", "n_chars": 23, "source": "kana_fix"}
+{"id": "bns_mt_f6aa76a549b4", "category": "character_banter", "kind": "fix2", "body": "いーなちん、どっこいっくの？", "n_chars": 14, "source": "kana_fix"}
+{"id": "EUI-00490", "category": "ui_formal", "kind": "fix2", "body": "高樹悲風多し", "n_chars": 6, "source": "kana_fix"}
+{"id": "EUI-00503", "category": "ui_formal", "kind": "fix2", "body": "中国大返し", "n_chars": 5, "source": "kana_fix"}
+{"id": "EUI-01400", "category": "ui_formal", "kind": "fix2", "body": "さやからの\n依頼を戦場で\n達成せよ", "n_chars": 17, "source": "kana_fix"}
+{"id": "EUI-01492", "category": "ui_formal", "kind": "fix2", "body": "お市の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 54, "source": "kana_fix"}
+{"id": "EUI-01493", "category": "ui_formal", "kind": "fix2", "body": "武田信玄の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 56, "source": "kana_fix"}
+{"id": "EUI-01494", "category": "ui_formal", "kind": "fix2", "body": "伊達政宗の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 56, "source": "kana_fix"}
+{"id": "EUI-01495", "category": "ui_formal", "kind": "fix2", "body": "濃姫の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 54, "source": "kana_fix"}
+{"id": "EUI-01496", "category": "ui_formal", "kind": "fix2", "body": "森蘭丸の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 55, "source": "kana_fix"}
+{"id": "EUI-01497", "category": "ui_formal", "kind": "fix2", "body": "稲姫の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 54, "source": "kana_fix"}
+{"id": "EUI-01498", "category": "ui_formal", "kind": "fix2", "body": "島津義弘の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 56, "source": "kana_fix"}
+{"id": "EUI-01499", "category": "ui_formal", "kind": "fix2", "body": "竹中半兵衛の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 57, "source": "kana_fix"}
+{"id": "EUI-01500", "category": "ui_formal", "kind": "fix2", "body": "毛利元就の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 56, "source": "kana_fix"}
+{"id": "EUI-01501", "category": "ui_formal", "kind": "fix2", "body": "北条氏康の特典のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 56, "source": "kana_fix"}
+{"id": "EUI-01502", "category": "ui_formal", "kind": "fix2", "body": "無双武将「阿国」のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 57, "source": "kana_fix"}
+{"id": "EUI-01503", "category": "ui_formal", "kind": "fix2", "body": "無双武将「お市」のパスワードを獲得しました。\n［宝物庫］→［ゲーム特典］→\n［１００万人の戦国無双］で確認できます", "n_chars": 57, "source": "kana_fix"}
+{"id": "EUI-01616", "category": "ui_formal", "kind": "fix2", "body": "初めまして！\n皆様の国の発展をお手伝いさせていただく\n[sa]さや[/]と申します", "n_chars": 41, "source": "kana_fix"}
+{"id": "EUI-02494", "category": "ui_formal", "kind": "fix2", "body": "敵が「握り飯」を落とすようになる", "n_chars": 16, "source": "kana_fix"}
+{"id": "EUI-04962", "category": "ui_formal", "kind": "fix2", "body": "うじざね ", "n_chars": 5, "source": "kana_fix"}
+{"id": "EUI-06028", "category": "ui_formal", "kind": "fix2", "body": "砥石崩れ", "n_chars": 4, "source": "kana_fix"}
+{"id": "EUI-06036", "category": "ui_formal", "kind": "fix2", "body": "忍城攻め", "n_chars": 4, "source": "kana_fix"}
+{"id": "EUI-06245", "category": "ui_formal", "kind": "fix2", "body": "七ツ石", "n_chars": 3, "source": "kana_fix"}
+{"id": "EUI-07189", "category": "ui_formal", "kind": "fix2", "body": "高樹悲風多し", "n_chars": 6, "source": "kana_fix"}
+{"id": "EUI-07339", "category": "ui_formal", "kind": "fix2", "body": "ねねとお松", "n_chars": 5, "source": "kana_fix"}
