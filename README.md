@@ -49,7 +49,7 @@
 - [docs/R6_ROOT_CAUSE.md](docs/R6_ROOT_CAUSE.md) — 0.5 战斗故障定位与 0.5-fix 方案
 - [docs/FAQ.md](docs/FAQ.md) — 日文残留、仅 RPCS3、存档、反馈
 - [docs/reports/0.5-fix_report.md](docs/reports/0.5-fix_report.md) — 0.5-fix 完整报告
-- [COPYRIGHT_AND_PRIVACY.md](COPYRIGHT_AND_PRIVACY.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md)
+- [COPYRIGHT_AND_PRIVACY.md](COPYRIGHT_AND_PRIVACY.md) · [CREDITS.md](CREDITS.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md)
 
 ## 快速说明
 
